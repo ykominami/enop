@@ -157,7 +157,7 @@ GEM
       unicode-emoji (~> 4.1)
     unicode-emoji (4.2.0)
     version_gem (1.1.15)
-    yard (0.9.45)
+    yard (0.9.46)
     ykutils (0.1.10)
       erubi
       filex
@@ -192,7 +192,7 @@ DEPENDENCIES
   rubocop-rake
   rubocop-rspec
   rufo
-  yard (~> 0.9.45)
+  yard (~> 0.9.46)
   ykutils (~> 0.1.10)
   ykxutils
 
