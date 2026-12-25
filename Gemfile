@@ -31,5 +31,5 @@ group :development do
   gem 'rufo'
 end
 
-gem 'rexml', '~> 3.4.4'
+gem 'rexml', '~> 3.4.5'
 
