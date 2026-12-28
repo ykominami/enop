@@ -6,7 +6,7 @@ source 'https://rubygems.org'
 gemspec
 
 group :development do
-  gem 'yard', '~> 0.9.46'
+  gem 'yard', '~> 0.9.47'
 end
 
 gem 'activerecord', '~> 7.1.6'
