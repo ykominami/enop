@@ -9,7 +9,8 @@ group :development do
   gem 'yard', '~> 0.9.46'
 end
 
-gem 'activerecord', '~> 7.1.6'
+# gem 'activerecord', '~> 7.1.6'
+gem 'activerecord'
 gem 'arxutils_sqlite3'
 gem 'ykxutils'
 gem 'ykutils', '~> 0.1.10'
@@ -33,3 +34,4 @@ end
 
 gem 'rexml', '~> 3.4.5'
 
+gem 'activesupport', '~> 7.2.3.1'
