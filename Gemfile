@@ -32,6 +32,6 @@ group :development do
   gem 'rufo'
 end
 
-gem 'rexml', '~> 3.4.5'
+gem 'rexml', '~> 3.5.3'
 
 gem 'activesupport', '~> 7.2.3.1'
